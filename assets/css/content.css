@@ -42,6 +42,8 @@ section>h2:not(:first-child){margin-top:64px}
 .news-list{list-style:none;padding:0;margin:0;font-size:14.5px;line-height:1.65}
 .news-list li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:baseline}
 .news-list li+li{margin-top:14px}
+.news-highlight{color:#c13939}
+@media(prefers-color-scheme:dark){.news-highlight{color:#ff9090}}
 .news-list time{white-space:nowrap;font-size:14px;font-weight:500;color:#64717e}
 .publications{margin-top:0}
 .publications ol.bibliography{margin-bottom:0}
